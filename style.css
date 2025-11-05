@@ -1,0 +1,27 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: 0 auto;
+    list-style: none;
+}
+  .qwe{
+    justify-content: space-around;
+    display: flex;
+    background-color: aqua;
+
+  }  
+  h1{
+    text-align: center;
+  }
+  .item{
+    height: 200px;
+    width: 200px;
+    background-color: red;
+    
+  }
+.asd{
+    display: flex;
+    justify-content: space-around;
+
+
+}
